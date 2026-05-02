@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Akhondi Digital Services - Professional SEO, Facebook Ads, Google Ads, and Website Development services to grow your business online.">
+    <title>Our Services - Akhondi Digital</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e40af;
+            --accent-color: #f59e0b;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --bg-light: #f8fafc;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+        
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--primary-color) !important;
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            padding: 120px 0 80px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-detail-card {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            padding: 40px;
+            margin-bottom: 40px;
+            transition: transform 0.3s ease;
+        }
+        
+        .service-detail-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .service-icon-large {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 30px;
+            color: white;
+            font-size: 40px;
+        }
+        
+        .pricing-card {
+            border: none;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+        
+        .pricing-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        
+        .pricing-card.featured {
+            border: 2px solid var(--primary-color);
+            position: relative;
+        }
+        
+        .pricing-card.featured::before {
+            content: 'Most Popular';
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--primary-color);
+            color: white;
+            padding: 5px 20px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        
+        .btn-primary-custom {
+            background: var(--accent-color);
+            border: none;
+            padding: 15px 30px;
+            font-weight: 600;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary-custom:hover {
+            background: #d97706;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .feature-list li {
+            padding: 8px 0;
+            position: relative;
+            padding-left: 30px;
+        }
+        
+        .feature-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+        
+        .footer {
+            background: var(--text-dark);
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .section-padding {
+            padding: 80px 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation (Same as index.html) -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-rocket me-2"></i>Akhondi Digital
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-primary-custom text-white px-3 ms-2" href="#contact">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold mb-4" data-aos="fade-up">Our Services</h1>
+            <p class="lead mb-0" data-aos="fade-up" data-aos-delay="100">Comprehensive digital marketing solutions tailored to drive real business growth</p>
+        </div>
+    </section>
+
+    <!-- Services Detail Section -->
+    <section class="section-padding">
+        <div class="container">
+            <!-- SEO Services -->
+            <div class="service-detail-card" data-aos="fade-up" id="seo">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="service-icon-large">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h2 class="display-6 fw-bold mb-4">SEO Services</h2>
+                        <p class="lead mb-4">Boost your organic visibility and drive targeted traffic with our proven SEO strategies. We help you rank higher in search results and attract quality leads.</p>
+                        
+                        <h5 class="mb-3">Our SEO Services Include:</h5>
+                        <ul class="feature-list mb-4">
+                            <li>Comprehensive SEO Audit & Analysis</li>
+                            <li>Keyword Research & Strategy</li>
+                            <li>On-Page Optimization</li>
+                            <li>Technical SEO Implementation</li>
+                            <li>Content Marketing & Creation</li>
+                            <li>Link Building & Digital PR</li>
+                            <li>Local SEO Optimization</li>
+                            <li>Monthly Performance Reporting</li>
+                        </ul>
+                        
+                        <a href="#contact" class="btn btn-primary-custom">Get SEO Quote</a>
+                    </div>
+                    <div class="col-lg-6">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" alt="SEO Dashboard" class="img-fluid rounded-4 shadow">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Facebook Ads -->
+            <div class="service-detail-card" data-aos="fade-up" data-aos-delay="100" id="facebook-ads">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 order-2 order-lg-1">
+                        <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=600&h=400&fit=crop" alt="Facebook Ads" class="img-fluid rounded-4 shadow">
+                    </div>
+                    <div class="col-lg-6 order-1 order-lg-2">
+                        <div class="service-icon-large">
+                            <i class="fab fa-facebook-f"></i>
+                        </div>
+                        <h2 class="display-6 fw-bold mb-4">Facebook Ads Management</h2>
+                        <p class="lead mb-4">Reach your ideal customers with highly targeted Facebook advertising campaigns. We create compelling ads that drive conversions and maximize your ROI.</p>
+                        
+                        <h5 class="mb-3">Our Facebook Ads Services:</h5>
+                        <ul class="feature-list mb-4">
+                            <li>Facebook & Instagram Ad Campaigns</li>
+                            <li>Audience Research & Targeting</li>
+                            <li>Creative Design & Copywriting</li>
+                            <li>A/B Testing & Optimization</li>
+                            <li>Retargeting Campaigns</li>
+                            <li>Lookalike Audience Creation</li>
+                            <li>Conversion Tracking Setup</li>
+                            <li>Detailed Performance Analytics</li>
+                        </ul>
+                        
+                        <a href="#contact" class="btn btn-primary-custom">Start Facebook Ads</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Google Ads -->
+            <div class="service-detail-card" data-aos="fade-up" data-aos-delay="200" id="google-ads">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="service-icon-large">
+                            <i class="fab fa-google"></i>
+                        </div>
+                        <h2 class="display-6 fw-bold mb-4">Google Ads Management</h2>
+                        <p class="lead mb-4">Maximize your ROI with expertly managed Google Ads campaigns across Search, Display, Shopping, and YouTube networks.</p>
+                        
+                        <h5 class="mb-3">Our Google Ads Expertise:</h5>
+                        <ul class="feature-list mb-4">
+                            <li>Search Campaign Management</li>
+                            <li>Shopping Ads for E-commerce</li>
+                            <li>Display Network Advertising</li>
+                            <li>YouTube Video Ads</li>
+                            <li>Performance Max Campaigns</li>
+                            <li>Keyword Research & Bidding</li>
+                            <li>Conversion Rate Optimization</li>
+                            <li>Detailed ROI Reporting</li>
+                        </ul>
+                        
+                        <a href="#contact" class="btn btn-primary-custom">Launch Google Ads</a>
+                    </div>
+                    <div class="col-lg-6">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop" alt="Google Ads" class="img-fluid rounded-4 shadow">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Website Development -->
+            <div class="service-detail-card" data-aos="fade-up" data-aos-delay="300" id="web-dev">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 order-2 order-lg-1">
+                        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&h=400&fit=crop" alt="Website Development" class="img-fluid rounded-4 shadow">
+                    </div>
+                    <div class="col-lg-6 order-1 order-lg-2">
+                        <div class="service-icon-large">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h2 class="display-6 fw-bold mb-4">Website Development</h2>
+                        <p class="lead mb-4">Custom websites that convert visitors into customers. We build fast, responsive, and SEO-optimized websites that drive business growth.</p>
+                        
+                        <h5 class="mb-3">Our Development Services:</h5>
+                        <ul class="feature-list mb-4">
+                            <li>Custom Website Design</li>
+                            <li>E-commerce Development</li>
+                            <li>WordPress Development</li>
+                            <li>Landing Page Creation</li>
+                            <li>Website Speed Optimization</li>
+                            <li>Mobile-Responsive Design</li>
+                            <li>SEO-Friendly Architecture</li>
+                            <li>Ongoing Maintenance & Support</li>
+                        </ul>
+                        
+                        <a href="#contact" class="btn btn-primary-custom">Start Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">Choose Your Package</h2>
+                <p class="lead">Flexible pricing plans designed for businesses of all sizes</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="fade-up">
+                    <div class="card pricing-card">
+                        <div class="card-body p-5 text-center">
+                            <h5 class="card-title text-uppercase text-muted">Starter</h5>
+                            <h2 class="display-4 fw-bold mb-3">$1,500<span class="fs-6 text-muted">/month</span></h2>
+                            <ul class="feature-list text-start mb-4">
+                                <li>SEO Audit & Strategy</li>
+                                <li>Basic Keyword Research</li>
+                                <li>On-Page Optimization (10 pages)</li>
+                                <li>Google My Business Setup</li>
+                                <li>Monthly Reporting</li>
+                            </ul>
+                            <a href="#contact" class="btn btn-outline-primary btn-lg">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card pricing-card featured">
+                        <div class="card-body p-5 text-center">
+                            <h5 class="card-title text-uppercase text-muted">Professional</h5>
+                            <h2 class="display-4 fw-bold mb-3">$3,500<span class="fs-6 text-muted">/month</span></h2>
+                            <ul class="feature-list text-start mb-4">
+                                <li>Everything in Starter</li>
+                                <li>Advanced SEO Campaign</li>
+                                <li>Content Creation (4 blog posts)</li>
+                                <li>Link Building (10 links/month)</li>
+                                <li>Facebook & Google Ads Management</li>
+                                <li>Bi-weekly Reporting</li>
+                            </ul>
+                            <a href="#contact" class="btn btn-primary-custom btn-lg">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card pricing-card">
+                        <div class="card-body p-5 text-center">
+                            <h5 class="card-title text-uppercase text-muted">Enterprise</h5>
+                            <h2 class="display-4 fw-bold mb-3">Custom</h2>
+                            <ul class="feature-list text-start mb-4">
+                                <li>Everything in Professional</li>
+                                <li>Custom Website Development</li>
+                                <li>Full Digital Marketing Strategy</li>
+                                <li>Dedicated Account Manager</li>
+                                <li>Priority Support</li>
+                                <li>Custom Reporting Dashboard</li>
+                            </ul>
+                            <a href="#contact" class="btn btn-outline-primary btn-lg">Contact Us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section (Same as index.html) -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h2 class="display-5 fw-bold mb-4">Ready to Get Started?</h2>
+                    <p class="lead mb-4">Choose the service that fits your needs and let's discuss your project requirements.</p>
+                    <div class="d-flex mb-3">
+                        <i class="fas fa-phone-alt text-primary me-3 mt-1"></i>
+                        <div>
+                            <h6 class="mb-1">Call Us</h6>
+                            <p class="mb-0">+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-3">
+                        <i class="fas fa-envelope text-primary me-3 mt-1"></i>
+                        <div>
+                            <h6 class="mb-1">Email Us</h6>
+                            <p class="mb-0">hello@akhondidigital.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <form class="contact-form">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Full Name *</label>
+                                <input type="text" class="form-control form-control-lg" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Email Address *</label>
+                                <input type="email" class="form-control form-control-lg" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Service Interest</label>
+                            <select class="form-select form-select-lg">
+                                <option>Select a service</option>
+                                <option>SEO Services</option>
+                                <option>Facebook Ads</option>
+                                <option>Google Ads</option>
+                                <option>Website Development</option>
+                                <option>Complete Digital Marketing Package</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Budget Range</label>
+                            <select class="form-select form-select-lg">
+                                <option>Select budget</option>
+                                <option>$1,500 - $3,000/month</option>
+                                <option>$3,000 - $5,000/month</option>
+                                <option>$5,000 - $10,000/month</option>
+                                <option>$10,000+/month</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-control form-control-lg" rows="4" placeholder="Tell us about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary-custom btn-lg">Get Free Consultation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Same as index.html) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <h5 class="mb-3">
+                        <i class="fas fa-rocket me-2"></i>Akhondi Digital
+                    </h5>
+                    <p>Transforming businesses through data-driven digital marketing strategies that deliver measurable results.</p>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="mb-3">Services</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#seo">SEO Services</a></li>
+                        <li><a href="#facebook-ads">Facebook Ads</a></li>
+                        <li><a href="#google-ads">Google Ads</a></li>
+                        <li><a href="#web-dev">Web Development</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="mb-3">Company</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="mb-3">Follow Us</h6>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white"><i class="fab fa-facebook-f fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin-in fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-instagram fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2025 Akhondi Digital. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+
+        // Form handling
+        document.querySelector('.contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your interest! We\'ll contact you within 24 hours to discuss your project.');
+            this.reset();
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

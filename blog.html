@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" 
+          content="Akhondi Digital Blog - Expert insights on digital marketing, SEO, Facebook Ads, Google Ads, and web development strategies to grow your business.">
+    <title>Blog - Digital Marketing Insights | Akhondi Digital</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e40af;
+            --accent-color: #f59e0b;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --bg-light: #f8fafc;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--primary-color) !important;
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            padding: 120px 0 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .blog-card {
+            border: none;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            border-radius: 15px;
+            overflow: hidden;
+            height: 100%;
+        }
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+
+        .blog-img {
+            height: 200px;
+            object-fit: cover;
+            width: 100%;
+        }
+
+        .category-badge {
+            background: var(--primary-color);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .search-form input {
+            border-radius: 50px 0 0 50px;
+            border-right: none;
+        }
+        .search-form button {
+            border-radius: 0 50px 50px 0;
+            background: var(--primary-color);
+            color: #fff;
+            border: 1px solid var(--primary-color);
+        }
+
+        .btn-primary-custom {
+            background: var(--accent-color);
+            border: none;
+            padding: 15px 30px;
+            font-weight: 600;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+        }
+        .btn-primary-custom:hover {
+            background: #d97706;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .footer {
+            background: var(--text-dark);
+            color: white;
+            padding: 60px 0 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation (fixed links) -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-rocket me-2"></i>Akhondi Digital
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-primary-custom text-white px-3 ms-2" href="index.html#contact">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold mb-4" data-aos="fade-up">Digital Marketing Insights</h1>
+            <p class="lead mb-0" data-aos="fade-up" data-aos-delay="100">Latest tips, strategies & trends from our experts</p>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Blog Posts -->
+                <div class="col-lg-8">
+                    <!-- Post 1 -->
+                    <article class="card blog-card mb-4" data-aos="fade-up">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=400&fit=crop" class="blog-img" alt="SEO Tips">
+                        <div class="card-body p-4">
+                            <span class="category-badge mb-2 d-inline-block">SEO</span>
+                            <h3 class="card-title fw-bold">10 SEO Mistakes Killing Your Rankings in 2024</h3>
+                            <p class="text-muted mb-2"><i class="far fa-calendar me-2"></i>10 Aug 2024 · <i class="far fa-clock me-2"></i>5 min read</p>
+                            <p class="card-text">Discover the most common SEO pitfalls businesses make and how to fix them to boost your organic traffic immediately.</p>
+                            <a href="#" class="btn btn-primary-custom">Read More</a>
+                        </div>
+                    </article>
+
+                    <!-- Post 2 -->
+                    <article class="card blog-card mb-4" data-aos="fade-up" data-aos-delay="100">
+                        <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&h=400&fit=crop" class="blog-img" alt="Facebook Ads">
+                        <div class="card-body p-4">
+                            <span class="category-badge mb-2 d-inline-block">Facebook Ads</span>
+                            <h3 class="card-title fw-bold">How to Scale Facebook Ads to $10K/Day Profitably</h3>
+                            <p class="text-muted mb-2"><i class="far fa-calendar me-2"></i>08 Aug 2024 · <i class="far fa-clock me-2"></i>8 min read</p>
+                            <p class="card-text">Proven strategies to scale your Facebook ad campaigns without killing your ROAS. Includes real case studies.</p>
+                            <a href="#" class="btn btn-primary-custom">Read More</a>
+                        </div>
+                    </article>
+
+                    <!-- Post 3 -->
+                    <article class="card blog-card mb-4" data-aos="fade-up" data-aos-delay="200">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=400&fit=crop" class="blog-img" alt="Google Ads">
+                        <div class="card-body p-4">
+                            <span class="category-badge mb-2 d-inline-block">Google Ads</span>
+                            <h3 class="card-title fw-bold">Google Ads 2024: Performance Max vs Standard Shopping</h3>
+                            <p class="text-muted mb-2"><i class="far fa-calendar me-2"></i>05 Aug 2024 · <i class="far fa-clock me-2"></i>6 min read</p>
+                            <p class="card-text">A data-driven comparison of Performance Max and Standard Shopping campaigns. Which drives better ROI?</p>
+                            <a href="#" class="btn btn-primary-custom">Read More</a>
+                        </div>
+                    </article>
+                    <!-- Post: My New Article -->
+<article class="card blog-card mb-4" data-aos="fade-up">
+  <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=400&fit=crop" class="blog-img" alt="My Post Image">
+  <div class="card-body p-4">
+    <span class="category-badge mb-2 d-inline-block">Marketing</span>
+    <h3 class="card-title fw-bold">My Amazing Blog Post Title</h3>
+    <p class="text-muted mb-2">
+      <i class="far fa-calendar me-2"></i>20 Aug 2025 · 
+      <i class="far fa-clock me-2"></i>5 min read
+    </p>
+    <p class="card-text">
+      This is where you write a short description of your blog post. Keep it under 2-3 sentences.
+    </p>
+    <a href="#" class="btn btn-primary-custom">Read More</a>
+  </div>
+</article>
+<!-- Post: How to Grow on Instagram in 2025 -->
+<article class="card blog-card mb-4" data-aos="fade-up">
+  <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&h=400&fit=crop" class="blog-img" alt="Instagram Growth">
+  <div class="card-body p-4">
+    <span class="category-badge mb-2 d-inline-block">Social Media</span>
+    <h3 class="card-title fw-bold">How to Grow on Instagram in 2025 (No Bots)</h3>
+    <p class="text-muted mb-2">
+      <i class="far fa-calendar me-2"></i>12 Aug 2025 · 
+      <i class="far fa-clock me-2"></i>7 min read
+    </p>
+    <p class="card-text">
+      Discover the organic strategies we used to gain 10K followers in 30 days—no paid ads, no bots.
+    </p>
+    <a href="#" class="btn btn-primary-custom">Read More</a>
+  </div>
+</article>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="col-lg-4">
+                    <!-- Search -->
+                    <div class="card mb-4" data-aos="fade-left">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Search</h5>
+                            <form class="search-form d-flex">
+                                <input class="form-control" type="search" placeholder="Search articles...">
+                                <button class="btn" type="submit"><i class="fas fa-search"></i></button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Categories -->
+                    <div class="card mb-4" data-aos="fade-left" data-aos-delay="100">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Categories</h5>
+                            <ul class="list-unstyled mb-0">
+                                <li><a href="#" class="text-decoration-none">SEO (12)</a></li>
+                                <li><a href="#" class="text-decoration-none">Facebook Ads (8)</a></li>
+                                <li><a href="#" class="text-decoration-none">Google Ads (10)</a></li>
+                                <li><a href="#" class="text-decoration-none">Web Design (6)</a></li>
+                                <li><a href="#" class="text-decoration-none">Case Studies (5)</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Newsletter -->
+                    <div class="card bg-primary text-white" data-aos="fade-left" data-aos-delay="200">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Stay Updated</h5>
+                            <p>Get the latest digital marketing tips delivered to your inbox.</p>
+                            <form>
+                                <input type="email" class="form-control mb-3" placeholder="Your email">
+                                <button class="btn btn-light text-primary fw-bold w-100">Subscribe</button>
+                            </form>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <h5 class="mb-3"><i class="fas fa-rocket me-2"></i>Akhondi Digital</h5>
+                    <p>Transforming businesses through data-driven digital marketing strategies.</p>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="services.html#seo" class="text-light text-decoration-none">SEO</a></li>
+                        <li><a href="services.html#facebook-ads" class="text-light text-decoration-none">Facebook Ads</a></li>
+                        <li><a href="services.html#google-ads" class="text-light text-decoration-none">Google Ads</a></li>
+                        <li><a href="services.html#web-dev" class="text-light text-decoration-none">Web Dev</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="mb-3">Company</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-light text-decoration-none">About</a></li>
+                        <li><a href="blog.html" class="text-light text-decoration-none">Blog</a></li>
+                        <li><a href="index.html#contact" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="mb-3">Follow Us</h6>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-light"><i class="fab fa-facebook-f fa-lg"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-linkedin-in fa-lg"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-instagram fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2024 Akhondi Digital. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        // Newsletter form
+        document.querySelector('aside form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            alert('Thanks for subscribing!');
+            this.reset();
+        });
+
+        // Search form
+        document.querySelector('.search-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            alert('Search functionality coming soon!');
+        });
+    </script>
+</body>
+</html>
